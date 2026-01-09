@@ -50,4 +50,4 @@ Add Item: POST /api/cart/add
 Body: { "productId": "PRODUCT_ID", "quantity": 1 }
 Next Steps
 Connect a real MongoDB instance if not using local.
-Integrate with a Frontend.
+Integrate with a Frontend."# E-commerce-backend" 
